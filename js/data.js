@@ -1,7 +1,7 @@
 // All site text and app data. To add an app or change a status, edit only this file.
 const LINKS = {
   site: 'https://drhamdymahdy.github.io/EHA-Apps/',
-  rosterWeb: 'https://drhamdymahdy.github.io/EHA-RousterMaker/',
+  rosterWeb: 'https://drhamdymahdy.github.io/EHA-Apps/rouster/',
   rosterFiles: 'https://github.com/DrHamdyMahdy/EHA-Apps/releases/download/roster-v2.0.0/',
   labFiles: 'https://github.com/DrHamdyMahdy/EHA-Apps/releases/download/lab-v2.0.0/',
   mail: 'hamdymahdy.yaqeen@gmail.com',

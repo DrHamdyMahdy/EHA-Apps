@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/EHA-Apps/rouster/sw.js', { scope: '/EHA-Apps/rouster/' })})}
