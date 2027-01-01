@@ -3,7 +3,7 @@ const LINKS = {
   site: 'https://drhamdymahdy.github.io/EHA-Apps/',
   rosterWeb: 'https://drhamdymahdy.github.io/EHA-Apps/rouster/',
   rosterFiles: 'https://github.com/DrHamdyMahdy/EHA-Apps/releases/download/roster-v2.0.0/',
-  labFiles: 'https://github.com/DrHamdyMahdy/EHA-Apps/releases/download/lab-v2.0.0/',
+  labFiles: 'https://github.com/DrHamdyMahdy/EHA-Apps/releases/download/lab-v2.2.0/',
   mail: 'hamdymahdy.yaqeen@gmail.com',
   linkedin: 'https://www.linkedin.com/in/hamdy-mahdy-5a2435168/',
 };
@@ -100,7 +100,7 @@ const APPS = [
     web: LINKS.rosterWeb,
   },
   {
-    id: 'lab', glyph: 'lab', status: 'stable', name: 'Laboratory Bills Calculator',
+    id: 'lab', glyph: 'lab', status: 'stable', version: '2.2.0', name: 'Laboratory Bills Calculator',
     en: {
       tag: 'Turns the laboratory report into priced invoices, ready to print.',
       features: ['Open the laboratory report and the app reads every patient and every test.', 'Prices are applied from the insurance list or the cash list.', 'One separate invoice for each patient, by day or by period.', 'Print all invoices, only selected patients or a whole department, or save them as PDF or Word.'],

@@ -12,7 +12,7 @@ function ringHTML() {
 }
 const fileHTML = () => {
   const f = app.files[file], ios = f.kind === 'ios';
-  return `<dl>${ios ? '' : `<div><dt>${t('size')}</dt><dd><bdi>${f.mb} MB</bdi></dd></div><div><dt>${t('version')}</dt><dd>2.0.0</dd></div>`}<div><dt>${t('system')}</dt><dd>${t(f.kind)}</dd></div></dl>
+  return `<dl>${ios ? '' : `<div><dt>${t('size')}</dt><dd><bdi>${f.mb} MB</bdi></dd></div><div><dt>${t('version')}</dt><dd>${app.version || '2.0.0'}</dd></div>`}<div><dt>${t('system')}</dt><dd>${t(f.kind)}</dd></div></dl>
   <span class="magnet"><a class="btn light${ios ? '" target="_blank" rel="noopener' : ' dl'}" href="${f.url}">${ios ? '' : ICON.down}<span>${t(ios ? 'openIos' : 'getIt')}</span></a></span>${ios ? `<p>${t('noDl')}</p>` : ''}`;
 };
 const steps = ([h, list]) => `<h3>${h}</h3><ol>${list.map((x) => `<li>${x}</li>`).join('')}</ol>`;
